@@ -1,0 +1,18 @@
+nav_node:
+  ros__parameters:
+    # Waypoints as a flat list: [x1, y1, x2, y2, ...] in metres (odom frame = start pose)
+    waypoints: [3.5, 0.0, 3.5, 3.5, -3.0, 3.0, -3.0, -3.0, 0.0, 0.0]
+
+    use_imu: true          # false = wheel odometry only (drifts more)
+
+    max_linear: 0.4        # m/s
+    max_angular: 1.5       # rad/s
+    k_linear: 0.6
+    k_angular: 2.0
+    goal_tolerance: 0.2    # m
+
+    obstacle_dist: 0.55    # start avoiding when something is this close ahead (m)
+    clear_dist: 0.9        # front is "clear" beyond this (m)
+    side_clear_dist: 0.7   # obstacle beside the robot counts as passed beyond this (m)
+    clear_time: 0.8        # keep driving straight this long after passing (s)
+    emergency_dist: 0.28   # anything closer within +-90 deg triggers avoidance (m)
